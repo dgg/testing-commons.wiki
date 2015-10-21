@@ -1,5 +1,5 @@
 ## 1.5.0.0, 2.1.0.0
-2015/08/26 @[[r: ac184f3]]
+2015/08/26 @ ac184f350de185f6d958a977a1c9554e7fb1d686
 <p>Release 1.5.0 of Testing.Commons including:</p>
 * Added `JsonString` class and `.Jsonify()` extension method to support compact JSON strings notations.
 <p>Release 2.1.0 of Testing.Commons.NUnit including:</p>
