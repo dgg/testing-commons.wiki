@@ -51,9 +51,9 @@ Wouldn't it be nice not having to escape all those quotes?
 
 Compact JSON notation uses single quotes (perfectly embeddable in C# strings without escaping) so instead of writing `"{\"property\"=\"value\"}"` we can write `"{'property'='value'}"`.
 
-## Expanding compact JSON
+### Expanding compact JSON
 
-### Instantiating `JsonString`
+#### Instantiating `JsonString`
 Compact JSON can be expanded by creating and instance of `JsonString` and than using it whenever the non-compact JSON is to be used. Such instances are implicitly convertible to strings.
 
 ``` csharp
@@ -63,7 +63,7 @@ var json = new JsonString("{'str' : 'value', 'number': 42}");
 string nonCompact = json;
 ```
 
-### Extending the compact JSON
+#### Extending the compact JSON
 Compact JSON can be expanded by calling the `.Jsonify()` extension method on the compact representation. The extension tends to be a little bit more performant as less objects are allocated in the process.
 
 ``` csharp
