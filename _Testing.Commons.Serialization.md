@@ -1,3 +1,5 @@
+* [[Up to parent|_Testing.Commons]]
+
 Converting an object's state into a form that can be persisted can be achieved in quite a few ways, both included in the .NET Framework or provided by third party libraries.
 
 Once serialization is contemplated as a feature, the mechanics to check whether a type is serializable and that the state is successfully saved and restored are pretty much independent of the actual details on how serialization/de-serialization is implemented.
