@@ -1,9 +1,3 @@
-## [[Constraints|_Testing.Commons.NUnit.Constraints]]
-
-One of the benefits of using NUnit is that provides a very flexible constraint model to create custom assertions.
-
-The objective of such assertions is improve both readabilty of tests as well as provide detailed and focused feedback when a test fails, which, although often overlooked, is one of the principal features of well-written tests.
-
 ## Arrange-Act-Assert
 Or triple-A is a common pattern used when testing.
 <br>
@@ -84,7 +78,13 @@ Assert.That(11.March(1977), Must.Have.Millisecond(0));
 
 To finish off, all of those assertion shortcuts have their counterpart as negative assertions:
 ```csharp
-	Assert.That(Yesterday, Must.Not.Be.After(Today));
-	Assert.That(Today, Must.Not.Be.CloseTo(nearbyFutureTime));
-	Assert.That(11.March(1977), Must.Not.Have.Year(1978));
+Assert.That(Yesterday, Must.Not.Be.After(Today));
+Assert.That(Today, Must.Not.Be.CloseTo(nearbyFutureTime));
+Assert.That(11.March(1977), Must.Not.Have.Year(1978));
 ```
+
+## [[Constraints|_Testing.Commons.NUnit.Constraints]]
+
+One of the benefits of using _NUnit_ is that provides a very flexible constraint model to create custom assertions.
+
+The objective of such assertions is improve both readabilty of tests as well as provide detailed and focused feedback when a test fails, which, although often overlooked, is one of the principal features of well-written tests.
