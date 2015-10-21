@@ -35,4 +35,4 @@ The only requirement is that you are using _NUnit_ as your testing framework and
 
 * ## [[SingleHostPerTest|_Testing.Commons.ServiceStack.SingleHostPerTest]]
 
-* ## [[Test facilities|_Testing.Commons.ServiceStack.Facilities]]
+* ## [[Test facilities|ServiceStack/_Testing.Commons.ServiceStack.Facilities]]
