@@ -51,3 +51,45 @@ Assert.That(GuidBuilder.Build(11), Is.EqualTo(new Guid("bbbbbbbb-bbbb-bbbb-bbbb-
 Assert.That(GuidBuilder.Build(0x3), Is.EqualTo(new Guid("33333333-3333-3333-3333-333333333333")));
 Assert.That(GuidBuilder.Build(0xd), Is.EqualTo(new Guid("dddddddd-dddd-dddd-dddd-dddddddddddd")));
 ```
+
+## StringGenerator
+When testing, sometimes strings of a given length are needed. It is pretty easy (and performant) to generate a string of a given length by repeating a single character, just use `new string(char, count)`.
+<br>
+But that standard feature might not be enough in certain cases.
+
+### Repeat a Pattern
+
+As mentioned, repeating a pattern a number of times is not included out-of-the-box in the BCL, but using `StringGenerator.RepeatPattern(pattern, length)` makes it equally easy:
+
+``` csharp
+var subject = new StringGenerator();
+Assert.That(subject.RepeatPattern("abc", 5), Is.EqualTo("abcab"));
+Assert.That(subject.RepeatPattern("abc", 2), Is.EqualTo("ab"));
+```
+
+### Numeric
+
+A special case of a pattern is a very common one: natural numbers from less than 10.
+<br>
+That special pattern received a named method `StringGenerator.Numeric(count)` which is equivalent to `StringGenerator.RepeatPattern("0123456789", length)`:
+
+``` csharp
+var subject = new StringGenerator();
+Assert.That(subject.Numeric(3), Is.EqualTo("012"));
+Assert.That(subject.Numeric(23), Is.EqualTo("01234567890123456789012"));
+```
+
+## KeyValue
+`System.Collection.KeyValuePair` is a useful class.
+<br>
+In fact, it is so useful of a concept, that was used as an input for feeding expectation into `Testing.Commons.Web.ProfileTestProvider`.
+
+It has one small drawback: being a generic class, generic arguments need to be specified every time it is instantiated.
+<br>
+That leads to a lot of syntactic noise.
+
+A lot of that noise can be removed by using a non-generic builder that takes advantage of type inference, thus removing the need to specify generic parameters:
+
+``` csharp
+var pair = KeyValue.New(1, 3m);
+```
