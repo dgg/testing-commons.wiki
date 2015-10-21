@@ -1,3 +1,9 @@
+## [[Constraints|_Testing.Commons.NUnit.Constraints]]
+
+One of the benefits of using NUnit is that provides a very flexible constraint model to create custom assertions.
+
+The objective of such assertions is improve both readabilty of tests as well as provide detailed and focused feedback when a test fails, which, although often overlooked, is one of the principal features of well-written tests.
+
 ## Arrange-Act-Assert
 Or triple-A is a common pattern used when testing.
 <br>
