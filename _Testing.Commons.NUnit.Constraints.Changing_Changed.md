@@ -1,6 +1,6 @@
 * [[Up to parent|_Testing.Commons.NUnit.Constraints]]
 
-## PropertyChangingConstraint and PropertyChangedConstraint
+## Property changing and changed constraints
 
 Interfaces `INotifyPropertyChanged` and `INotifyPropertyChanging` are important for certain popular frameworks.
 <br>
