@@ -1,4 +1,4 @@
-* [[Up to parent|_Testing.Commons.NUnit.Constraints]]
+* [[Up to parent|_Testing.Commons.NUnit]]
 
 One of the benefits of using _NUnit_ is that provides a very flexible constraint model to create custom assertions.
 
