@@ -1,0 +1,16 @@
+# Target Platform
+**Testing.Commons** is a .Net library.
+It is developed in C# in Visual Studio 2015 targeting the 4.0 version of the framework.
+In theory, it should run in every platform that supports the .Net Framework as it is "pure" .Net (no explicit Interop, P/Invoke or OS function calls).
+
+# Build sources
+Building the library is as simple as getting the latest source code from the repository and from a _Powershell_ prompt that contains .Net framework _MsBuild.exe_ in the path, invoke:
+
+``` console
+path_to_source_code\build.ps1
+```
+
+and the built binaries and XML documentation can be copied from `path_to_source_code\release` into the folder that contains dependencies for your solution.
+
+# Get the binaries
+Binaries are distributed as _NuGet_ packages from the official live feed: [Testing.Commons](https://www.nuget.org/packages?q=testing.commons).
