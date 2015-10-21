@@ -6,7 +6,7 @@
 * Added `JsonEqualConstraint` constraint, `Must.Be.Json()` constraint builder and `AsJson()` extension to support assertion on compact JSON strings
 
 
-* Changed documentation structure for [[url:https://www.assembla.com/spaces/testing-commons/wiki/Constraints|NUnit Constraints
+* Changed documentation structure for [NUnit Constraints](https://github.com/dgg/testing-commons/wiki/_Testing.Commons.NUnit.Constraints)
 
 ## 1.4.0.0, 2.0.0.0, 2.0.0.0
 2015/07/21 be7d44aa92
