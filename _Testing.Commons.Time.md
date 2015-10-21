@@ -1,3 +1,5 @@
+* [[Up to parent|_Testing.Commons]]
+
 The BCL offers some structures to deal with the concept of time.
 
 Despite of their glitches (minor or major) they are widely used, but the API to create their instances is not very intuitive. When testing, sometimes dates are hardcoded within the test code and it would be preferable to include a more expressive way to create those instances.
