@@ -7,7 +7,7 @@ The most commons scenarios, from the testing point of view are
 * check that the serialized form of an object contains the same values as the original
 * provide examples of the serialization format
 
-## An abstraction for a round-trip
+### An abstraction for a round-trip
 The first two of the supported scenarios are coded in the `IRoundtripSerializer` that representes a generic way of serializing an object for its later serialization.
 
 Implementation of such interface are included for common serialization methods included in the .NET Framework: `BinaryRoundtripSerializer`, `XmlRoundtripSerializer`, `DataContractRoundtripSerializer`, `DataContractJsonRoundtripSerializer`, `JsonRoundtripSerializer`.
@@ -28,7 +28,7 @@ using (var subject = new BinaryRoundtripSerializer<Serializable>())
 }
 ```
 
-## An abstraction for deserialization
+### An abstraction for deserialization
 The last of the supported scenarios is coded in the `IDeserializer` that representes a generic way of transforming a string serialization representation into an object.
 
 Implementation of such interface are included for common serialization methods included in the .NET Framework: `XmlDeserializer`, `DataContractDeserializer`, `DataContractJsonDeserializer`, `JsonDeserializer`.
@@ -43,7 +43,7 @@ Assert.That(deserialized.D, Is.EqualTo(3m));
 Assert.That(deserialized.S, Is.EqualTo("s"));
 ```
 
-# Compact JSON
+## Compact JSON
 
 Sometimes, in our tests, we need to write JSON strings, such as `{"prop": "value"}`. Unfortunately for us C# developers, the double quote needs to be escaped in order for the string to be a valid C# string. That creates a lot of noise in our tests.
 
