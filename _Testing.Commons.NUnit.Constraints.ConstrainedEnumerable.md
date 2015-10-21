@@ -1,6 +1,6 @@
 * [[Up to parent|_Testing.Commons.NUnit.Constraints]]
 
-## `ConstrainedEnumerable`
+## ConstrainedEnumerable
 
 Allows applying a different constraint to each member of a enumerable.
 
