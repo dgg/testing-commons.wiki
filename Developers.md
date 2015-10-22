@@ -17,3 +17,4 @@ Binaries are distributed as _NuGet_ packages from the official live feed: [Testi
 
 ![Testing.Commons Nuget](img/Testing.Commons.NuGet.png)
 ![Testing.Commons.NUnit Nuget](img/Testing.Commons.NUnit.NuGet.png)
+![Testing.Commons.ServiceStack Nuget](img/Testing.Commons.NUnit.ServiceStack.png)
