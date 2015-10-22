@@ -45,8 +45,6 @@ public class UsefulWhenDealingWithSubjectsWithMockableDependencies : ArrangingTe
     }
 }
 ```
-* ## [[Constraints|_Testing.Commons.NUnit.Constraints]]
-
 
 ## Asserting Dates
 A set of `Must` extensions has been provided in order to have nicer syntax when asserting instances of `DateTime`:
