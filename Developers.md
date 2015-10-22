@@ -14,3 +14,6 @@ and the built binaries and XML documentation can be copied from `path_to_source_
 
 ## Get the binaries
 Binaries are distributed as _NuGet_ packages from the official live feed: [Testing.Commons](https://www.nuget.org/packages?q=testing.commons).
+
+![Testing.Commons Nuget](img/Testing.Commons.NuGet.png)
+![Testing.Commons.NUnit Nuget](img/Testing.Commons.NUnit.NuGet.png)
