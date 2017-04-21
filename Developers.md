@@ -1,10 +1,13 @@
 ## Target Platform
 **Testing.Commons** is a .Net library.
-It is developed in C# in Visual Studio 2015 targeting the 4.0 version of the framework.
+It is developed in C# in Visual Studio 2017 targeting the 4.0 version of the framework and netstandard 1.1.
+
 In theory, it should run in every platform that supports the .Net Framework as it is "pure" .Net (no explicit Interop, P/Invoke or OS function calls).
 
+However, the _netstandard_ version of the library has dropped support fro several features that have changed drastically: configuration, web and serialization.
+
 ## Build sources
-Building the library is as simple as getting the latest source code from the repository and from a _Powershell_ prompt that contains .Net framework _MsBuild.exe_ in the path, invoke:
+Building the library is as simple as getting the latest source code from the repository and from a _Powershell_ prompt that contains (a _netcore_-enabled version of) .Net framework _MsBuild.exe_ in the path, invoke:
 
 ``` console
 path_to_source_code\build.ps1
