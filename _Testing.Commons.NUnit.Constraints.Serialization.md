@@ -1,5 +1,8 @@
 * [[Up to parent|_Testing.Commons.NUnit.Constraints]]
 
+> **NOTE**:
+> Serialization-related constraints have been removed in the _netstandard_ version of the library.
+
 ## Serialization constraints
 
 In order to check that instances of types can be successfully serialized and de-serialized and that object state is maintained, the `SerializationConstraint` can be used to apply constraints to an instance that has been de-serialized from a previous serialization.
