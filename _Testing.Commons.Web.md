@@ -1,7 +1,8 @@
 * [[Up to parent|_Testing.Commons]]
 
 <blockquote><strong>NOTE</strong>:<br/>
-Testing for web/related technologies has been dropped in the _netstandard_version of the library due to how different web development will be from now on. Time to move on from _WebForms_ and the provider model.
+Testing for web/related technologies has been dropped in the <i>netstandard</i> version of the library due to how different web development will be from now on.<br/>
+Time to move on from <i>WebForms</i> and the provider model.
 </blockquote>
 
 
