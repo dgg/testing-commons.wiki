@@ -1,7 +1,7 @@
 * [[Up to parent|_Testing.Commons]]
 
 <blockquote><strong>NOTE</strong>:<br/>
-Serialization / deserialization support for binary, Json Contract, Json flavors has been dropped in the _netstandard_version of the library.
+Serialization / deserialization support for binary, Json Contract, Json flavors has been dropped in the <em>netstandard</em> version of the library.
 
 If Json contract serialization features are needed, the most straightforward way would be adding the Nuget dependencies to your testing project and copy the code from the repository. But you are probably better off taking a dependency on a much better Json library.
 </blockquote>
