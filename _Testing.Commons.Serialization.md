@@ -1,5 +1,11 @@
 * [[Up to parent|_Testing.Commons]]
 
+<blockquote><strong>NOTE</strong>:<br/>
+Serialization / deserialization support for binary, Json Contract, Json flavors has been dropped in the _netstandard_version of the library.
+
+If Json contract serialization features are needed, the most straightforward way would be adding the Nuget dependencies to your testing project and copy the code from the repository. But you are probably better off taking a dependency on a much better Json library.
+</blockquote>
+
 Converting an object's state into a form that can be persisted can be achieved in quite a few ways, both included in the .NET Framework or provided by third party libraries.
 
 Once serialization is contemplated as a feature, the mechanics to check whether a type is serializable and that the state is successfully saved and restored are pretty much independent of the actual details on how serialization/de-serialization is implemented.
