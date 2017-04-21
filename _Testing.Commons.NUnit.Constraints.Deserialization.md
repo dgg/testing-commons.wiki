@@ -1,5 +1,8 @@
 * [[Up to parent|_Testing.Commons.NUnit.Constraints]]
 
+> **NOTE**:
+> Deserialization-related constraints have been removed in the _netstandard_ version of the library.
+
 ## Deserialization constraints
 
 In order to control the input for the deserialization process `DeserializationConstraint` can be used to apply constraints to an instance that has been de-serialized from the given serialization representation.
