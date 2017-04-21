@@ -1,5 +1,8 @@
 * [[Up to parent|_Testing.Commons.NUnit.Constraints]]
 
+> **NOTE**:
+>`MatchingConstraint` has been removed in the _netstandard_ version of the library due to _ExpectedObjects_ not supporting other than _net_ runtimes.
+
 ## MatchingConstraint
 
 Complex objects can be problematic to assert. Some of the problems include: huge arranage section, complex building logic, repetition of production logic or even imposibility of recreating object.
