@@ -1,4 +1,18 @@
 ## 1.5.0.0, 2.1.0.0
+2017/04/21 fe18b68d8031ebb026f3363d7cbf067f2cc4b2a3
+Release 2.0.0 of Testing.Commons and 4.0.0:
+
+* Include netstandard1.1 library
+* Remove binary, datacontract json and Json serialization artifacts from netstandard library
+* Remove configuration tester helpers from netstandard library
+* Remove web tester helpers from netstandard library
+
+Release 4.0.0 of Testing.Commons.NUnit including:
+* Include netstandard1.6 library
+* Remove binary, datacontract json and Json serialization constraints from netstandard library
+* Remove `MatchingConstraint` from netstandard library due to non-existent support from `ExpectedObjects`
+
+## 1.5.0.0, 2.1.0.0
 2015/08/26 ac184f3
 <p>Release 1.5.0 of Testing.Commons including:</p>
 * Added `JsonString` class and `.Jsonify()` extension method to support compact JSON strings notations.
