@@ -1,5 +1,9 @@
 * [[Up to parent|_Testing.Commons]]
 
+<blockquote><strong>NOTE</strong>:<br/>
+Configuration testing support has been dropped in the _netstandard_version of the library due to a major shift in how configuration is expected to be implemented.
+</blockquote>
+
 ## Pre-Requisites
 1. You know the options you have in order to provide configuration values to your application.
 1. Your application gets its configuration from custom sections.
