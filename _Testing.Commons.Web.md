@@ -1,5 +1,10 @@
 * [[Up to parent|_Testing.Commons]]
 
+<blockquote><strong>NOTE</strong>:<br/>
+Testing for web/related technologies has been dropped in the _netstandard_version of the library due to how different web development will be from now on. Time to move on from _WebForms_ and the provider model.
+</blockquote>
+
+
 ## `ProfileTestProvider`. The ASP.NET Profile System
 Since 2.0, ASP.NET provides a solid provider model to store user-specific information.
 <br>
