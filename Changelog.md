@@ -1,6 +1,13 @@
+## 4.1.0.0
+2017/05/11 #29ab777b714bd4e1e2a6c5a9fbfc9a3f67417e6a
+
+Release 4.1.0 of Testing.Commons.NUnit including:
+* Upgrade `ExpectedObjects` version
+* Re-include `MatchingConstraint` from netstandard library due to newly developed support
+
 ## 2.0.0.0, 4.0.0.0
 2017/04/21 fe18b68d8031ebb026f3363d7cbf067f2cc4b2a3
-Release 2.0.0 of Testing.Commons and 4.0.0:
+Release 2.0.0 of Testing.Commons:
 
 * Include netstandard1.1 library
 * Remove binary, datacontract json and Json serialization artifacts from netstandard library
