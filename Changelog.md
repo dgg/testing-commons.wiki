@@ -1,5 +1,5 @@
 ## 4.1.0.0
-2017/05/11 #29ab777b714bd4e1e2a6c5a9fbfc9a3f67417e6a
+2017/05/11 29ab777b714bd4e1e2a6c5a9fbfc9a3f67417e6a
 
 Release 4.1.0 of Testing.Commons.NUnit including:
 * Upgrade `ExpectedObjects` version
