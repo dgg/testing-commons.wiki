@@ -21,3 +21,10 @@ Binaries are distributed as _NuGet_ packages from the official live feed: [Testi
 ![Testing.Commons Nuget](img/Testing.Commons.NuGet.png)
 ![Testing.Commons.NUnit Nuget](img/Testing.Commons.NUnit.NuGet.png)
 ![Testing.Commons.ServiceStack Nuget](img/Testing.Commons.ServiceStack.NuGet.png)
+
+### Strong naming
+I took the decision of not strong-naming any of the assemblies, as I think strong-naming causes more trouble than anything with NuGet.<br/>
+In quite a few years of .NET development I have been able to dodge the need to strong name my assemblies; I suggest you do the same. 
+
+[Documentation from Microsoft](https://github.com/dotnet/corefx/blob/master/Documentation/project-docs/strong-name-signing.md#1-microsoft-strong-names-their-assemblies-should-i) suggests to revert to strong-naming only when strictly necessary and those scenarios are rare enough to not provide general support.<br/>
+However, even for those edge cases, there is a workaround: use the [StrongNamer](https://www.nuget.org/packages/StrongNamer/) Nuget package in those strong-named projects of yours that reference any of the _Testing.Commons_ packages.
