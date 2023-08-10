@@ -80,6 +80,9 @@ Assert.That(subject.Numeric(23), Is.EqualTo("01234567890123456789012"));
 ```
 
 ## KeyValue
+> **DEPRECATED in 3.0**
+> <br/>Use `System.Collections.Generic.KeyValuePair.Create()`
+
 `System.Collection.KeyValuePair` is a useful class.
 <br>
 In fact, it is so useful of a concept, that was used as an input for feeding expectation into `Testing.Commons.Web.ProfileTestProvider`.
