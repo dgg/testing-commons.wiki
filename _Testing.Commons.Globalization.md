@@ -1,6 +1,9 @@
 * [[Up to parent|_Testing.Commons]]
 
 ## CultureReseter
+> **DEPRECATED in 3.0**
+> <br/>Use test library capabilities. Eg. `NUnit.Framework.SetCultureAttribute`
+
 Some unit testing frameworks provide the ability to change the culture in which certain tests run, but sometimes one needs certain portions of a single test to run under different cultures, or just have finer control on `Thread.CurrentCulture` or `Thread.CurrentUICulture`.
 <br>
 And of course "cleaning one's mess" after finishing the test is a must.
