@@ -1,14 +1,14 @@
 * [[Up to parent|_Testing.Commons.NUnit.Constraints]]
 
-## EnumerableCountConstraint
+## EnumerableTallyConstraint
 
 Even though _NUnit_ provides ways of asserting the number of elements of arrays and collections through `Has.Length.` and `Has.Count.`, support falls short when "pure" enumerables are asserted, such as the ones returned from LINQ queries.
 
-For that purpose one can use `EnumerableCountConstraint`:
+For that purpose one can use `EnumerableTallyConstraint`:
 
 ```csharp
 IEnumerable e = new[] { 1, 2, 3 }.Where(i => i <= 2);
-Assert.That(e, Must.Have.Count(Is.LessThan(3)));
+Assert.That(e, Haz.Tally(Is.LessThan(3)));
 ```
 
 That provides complete failing feedback:
