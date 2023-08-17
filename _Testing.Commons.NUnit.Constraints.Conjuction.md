@@ -5,7 +5,7 @@
 This base class allows composing constraints while providing specific feedback about the constraint that actually failed.
 
 ```csharp
-Assert.That(4, Must.Satisfy.Conjunction(Is.GreaterThan(1), Is.GreaterThan(3)));
+Assert.That(4, Satisfies.Conjunction(Is.GreaterThan(1), Is.GreaterThan(3)));
 ```
 
 Which, when failing, provides the following output:
