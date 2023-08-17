@@ -10,7 +10,7 @@ The objective of such assertions is improve both readabilty of tests as well as 
 
 * ## [[Property Changing and Changed|_Testing.Commons.NUnit.Constraints.Changing_Changed]]
 
-* ## [[EnumerationTally|_Testing.Commons.NUnit.Constraints.EnumerationTally]]
+* ## [[EnumerableTally|_Testing.Commons.NUnit.Constraints.EnumerationTally]]
 
 * ## [[Serialization|_Testing.Commons.NUnit.Constraints.Serialization]]
 
