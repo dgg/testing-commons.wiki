@@ -19,7 +19,7 @@ The constraint can be used simply by newing it up and passing it as an argument 
 public void CanBeCreatedWithExtension()
 {
     Assert.That(new[] { 1, 2 }, new ConstrainedEnumerable(Is.EqualTo(1), Is.LessThan(3)));
-    Assert.That(new[] {1, 2}, Must.Be.Constrained(Is.EqualTo(1), Is.LessThan(3)));
+    Assert.That(new[] {1, 2}, Iz.Constrained(Is.EqualTo(1), Is.LessThan(3)));
 }
 ```
 
