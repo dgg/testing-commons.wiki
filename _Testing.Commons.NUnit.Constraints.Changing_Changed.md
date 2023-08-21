@@ -11,8 +11,8 @@ And asserting on events and their properties usually leads to obscure tests.
 ```csharp
 var raising = new RaisingSubject();
             
-Assert.That(() => raising.I = 3, Must.Raise.PropertyChanged(raising, r => r.I));
-Assert.That(() => raising.I = 3, Must.Raise.PropertyChanging(raising, Is.Not.Empty));
+Assert.That(() => raising.I = 3, Raises.PropertyChanged(raising, r => r.I));
+Assert.That(() => raising.I = 3, Raises.PropertyChanging(raising, Is.Not.Empty));
 ```
 
 And of course give detailed feedback when assertions fail:
