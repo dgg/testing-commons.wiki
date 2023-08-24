@@ -27,5 +27,5 @@ Expected: raise event 'PropertyChanging' and property PropertyName equal to "I"
 Likewise, it can be asserted that an event was not raised:
 
 ```csharp
-Assert.That(() => notRaising.I = 3, Must.Not.Raise.PropertyChanged(notRaising));
+Assert.That(() => notRaising.I = 3, Doez.NotRaise.PropertyChanged(notRaising));
 ```
