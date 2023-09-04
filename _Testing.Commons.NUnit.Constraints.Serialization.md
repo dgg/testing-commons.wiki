@@ -1,7 +1,9 @@
 * [[Up to parent|_Testing.Commons.NUnit.Constraints]]
 
 > **NOTE**:
-> Serialization-related constraints have been removed in the _netstandard_ version of the library.
+> Serialization / deserialization support for binary, Json Contract, Json flavors have been **DEPRECATED in 3.0**
+
+> Some serialization-related constraints have been removed in the _netstandard_ version of the library.
 
 ## Serialization constraints
 
@@ -11,29 +13,18 @@ All the insfrastructure code to support the serialization and de-serialization p
 <br>Common instances of that interface are provided for the following creation extensions:
 
 ```csharp
-Assert.That(new Serializable { D = 3m, S = "s" },
-    Must.Be.BinarySerializable<Serializable>(
+Assert.That(Serializable.DataContractString("s", 3m),
+    Iz.DataContractDeserializable<Serializable>(
         Has.Property("S").EqualTo("s")
         .And.Property("D").EqualTo(3m)));
 ```
 ```csharp
 Assert.That(Serializable.DataContractString("s", 3m),
-    Must.Be.DataContractDeserializable<Serializable>(
+    Iz.XmlSerializable<Serializable>(
         Has.Property("S").EqualTo("s")
         .And.Property("D").EqualTo(3m)));
 ```
-```csharp
-Assert.That(Serializable.DataContractString("s", 3m),
-    Must.Be.XmlSerializable<Serializable>(
-        Has.Property("S").EqualTo("s")
-        .And.Property("D").EqualTo(3m)));
-```
-```csharp
-Assert.That(Serializable.DataContractString("s", 3m),
-    Must.Be.JsonSerializable<Serializable>(
-        Has.Property("S").EqualTo("s")
-        .And.Property("D").EqualTo(3m)));
-```
+
 
 Extensibility can be achieved by passing your own implementation of the interface to the creation extension:
 
@@ -41,7 +32,7 @@ Extensibility can be achieved by passing your own implementation of the interfac
 var serializer = MockRepository.GenerateStub<IRoundtripSerializer<Serializable>>();
 serializer.Stub(s => s.Deserialize()).Return(serializable);
 Assert.That(serializable,
-    Must.Be.Serializable(serializer, 
+    Iz.Serializable(serializer, 
         Has.Property("S").EqualTo("s")
         .And.Property("D").EqualTo(3m)));
 ```
