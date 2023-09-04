@@ -25,7 +25,7 @@ Assert.That(someProperJson, new JsonEqualConstraint("{'prop'='value'}"));
 It can also be used via the Json extension:
 
 ```csharp
-Assert.That(someProperJson, Must.Be.Json("{'prop'='value'}"));
+Assert.That(someProperJson, Iz.Json("{'prop'='value'}"));
 ```
 
 ### Modifying `.Equal()`
