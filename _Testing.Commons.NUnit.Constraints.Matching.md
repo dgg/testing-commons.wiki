@@ -38,7 +38,7 @@ public void Matches_WithCollectionMemberWithSameShapeAndValues_True()
 
 
     // equivalent to
-    Assert.That(subject, Must.Match.Expected(expected));
+    Assert.That(subject, Haz.Match(expected));
 }
 ```
 
