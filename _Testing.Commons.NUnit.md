@@ -49,40 +49,40 @@ public class UsefulWhenDealingWithSubjectsWithMockableDependencies : ArrangingTe
 ## Asserting Dates
 A set of `Must` extensions has been provided in order to have nicer syntax when asserting instances of `DateTime`:
 ```csharp
-Assert.That(Tomorrow, Must.Be.After(Today));
-Assert.That(Yesterday, Must.Be.Before(Today));
-Assert.That(Tomorrow, Must.Be.OnOrAfter(Today));
-Assert.That(Yesterday, Must.Be.OnOrBefore(Today));
+Assert.That(Tomorrow, Iz.After(Today));
+Assert.That(Yesterday, Iz.Before(Today));
+Assert.That(Tomorrow, Iz.OnOrAfter(Today));
+Assert.That(Yesterday, Iz.OnOrBefore(Today));
 ```
 
 Besides, there is a concept of "closeness" between two `DateTime` instances, which is a variable span of time defaulted to 20 milliseconds, but configurable in the assertion:
 ```csharp
-Assert.That(Today, Must.Be.CloseTo(nearbyPastTime));
-Assert.That(Today, Must.Be.CloseTo(nearbyFutureTime));
-Assert.That(Today, Must.Be.CloseTo(nearbyPastTime, ms: 35));
-Assert.That(Today, Must.Be.CloseTo(nearbyFutureTime, within: 35.Milliseconds()));
+Assert.That(Today, Iz.CloseTo(nearbyPastTime));
+Assert.That(Today, Iz.CloseTo(nearbyFutureTime));
+Assert.That(Today, Iz.CloseTo(nearbyPastTime, ms: 35));
+Assert.That(Today, Iz.CloseTo(nearbyFutureTime, within: 35.Milliseconds()));
 ```
 
 On top of that, specific properies of the `DateTime` instance can be asserted:
 ```csharp
-Assert.That(11.March(1977), Must.Have.Year(1977));
-Assert.That(11.March(1977), Must.Have.Month(3));
-Assert.That(11.March(1977), Must.Have.Day(11));
-Assert.That(11.March(1977), Must.Have.Hour(0));
-Assert.That(11.March(1977), Must.Have.Minute(0));
-Assert.That(11.March(1977), Must.Have.Second(0));
-Assert.That(11.March(1977), Must.Have.Millisecond(0));
+Assert.That(11.March(1977), Haz.Year(1977));
+Assert.That(11.March(1977), Haz.Month(3));
+Assert.That(11.March(1977), Haz.Day(11));
+Assert.That(11.March(1977), Haz.Hour(0));
+Assert.That(11.March(1977), Haz.Minute(0));
+Assert.That(11.March(1977), Haz.Second(0));
+Assert.That(11.March(1977), Haz.Millisecond(0));
 ```
 
 To finish off, all of those assertion shortcuts have their counterpart as negative assertions:
 ```csharp
-Assert.That(Yesterday, Must.Not.Be.After(Today));
-Assert.That(Today, Must.Not.Be.CloseTo(nearbyFutureTime));
-Assert.That(11.March(1977), Must.Not.Have.Year(1978));
+Assert.That(Yesterday, Is.Not.After(Today));
+Assert.That(Today, Is.Not.CloseTo(nearbyFutureTime));
+Assert.That(11.March(1977), Has.No.Year(1978));
 ```
 
 ## [[Constraints|_Testing.Commons.NUnit.Constraints]]
 
 One of the benefits of using _NUnit_ is that provides a very flexible constraint model to create custom assertions.
 
-The objective of such assertions is improve both readabilty of tests as well as provide detailed and focused feedback when a test fails, which, although often overlooked, is one of the principal features of well-written tests.
+The objective of such assertions is improve both readability of tests as well as provide detailed and focused feedback when a test fails, which, although often overlooked, is one of the principal features of well-written tests.
